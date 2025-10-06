@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Mini Social</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="/app.css"/>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Mini Social</h1>
+      <div id="auth-area"></div>
+    </header>
+
+    <main>
+      <section id="create-post" class="card hidden">
+        <h3>Create Post</h3>
+        <textarea id="post-content" placeholder="What's on your mind?"></textarea>
+        <button id="create-post-btn">Post</button>
+      </section>
+
+      <section id="timeline" class="card">
+        <h3>Timeline</h3>
+        <div id="posts"></div>
+      </section>
+
+      <aside id="profile-card" class="card hidden">
+        <h3>Profile</h3>
+        <div id="profile-info"></div>
+        <button id="follow-btn" class="hidden">Follow</button>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
